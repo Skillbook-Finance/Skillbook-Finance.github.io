@@ -90,3 +90,22 @@ th{font-weight:500;color:var(--muted);font-size:.76rem}tbody tr:last-child td{bo
 .home-art img{display:block;width:100%;height:auto;border-radius:10px}
 .home-art figcaption{font-size:.68rem;color:var(--muted);text-align:right;margin-top:5px;line-height:1.35}
 @media(max-width:850px){.home-hero{grid-template-columns:minmax(0,1fr);gap:10px}.home-art{display:none}}
+
+/* Three compact portfolio scorecards on the homepage. */
+.portfolio-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.portfolio-summary{min-width:0;background:linear-gradient(145deg,rgba(234,240,234,.64),rgba(255,255,255,.82));border:1px solid var(--line);border-radius:8px;padding:14px 15px}
+.portfolio-summary-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.portfolio-summary h3{margin:0;font-size:1rem;font-weight:550;overflow-wrap:anywhere}
+.portfolio-summary h3 a{text-decoration:none}.portfolio-summary h3 a:hover{text-decoration:underline}
+.portfolio-status{color:var(--muted);font-size:.68rem;white-space:nowrap}
+.portfolio-benchmark{font-size:.76rem;color:var(--muted);margin:4px 0 12px}
+.portfolio-main-stat{display:flex;flex-direction:column;gap:2px;margin-bottom:12px}
+.portfolio-main-stat span{font-size:.74rem;color:var(--muted)}
+.portfolio-main-stat strong{font-size:clamp(1.7rem,2.4vw,2.15rem);font-weight:500;line-height:1.2;color:var(--forest);font-variant-numeric:tabular-nums}
+.portfolio-main-stat strong.positive{color:var(--positive)}.portfolio-main-stat strong.negative{color:var(--red)}
+.portfolio-stat-list{margin:0;font-size:.78rem}
+.portfolio-stat-list div{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line)}
+.portfolio-stat-list dt{color:var(--muted)}.portfolio-stat-list dd{margin:0;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:500}
+.portfolio-summary-foot{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1px solid var(--line);padding-top:8px;font-size:.7rem;color:var(--muted)}
+.portfolio-summary-foot a{white-space:nowrap;color:var(--sage)}
+@media(max-width:850px){.portfolio-overview{grid-template-columns:1fr}.portfolio-summary{padding:14px}.portfolio-main-stat strong{font-size:1.8rem}}
