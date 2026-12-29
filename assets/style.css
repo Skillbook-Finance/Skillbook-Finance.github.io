@@ -82,3 +82,11 @@ th{font-weight:500;color:var(--muted);font-size:.76rem}tbody tr:last-child td{bo
   th,td{padding:9px 8px}.intro{margin-bottom:18px}.footer-inner{align-items:flex-start}
   .approach{grid-template-columns:1fr;gap:12px;padding:15px}.home-intro .home-lead{font-size:1rem}
 }
+
+/* Home illustration: original local SVG, compact editorial layout. */
+.home-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,34%);align-items:center;gap:26px;margin-bottom:20px}
+.home-hero .home-intro{margin-bottom:0;min-width:0}
+.home-art{margin:0;min-width:0}
+.home-art img{display:block;width:100%;height:auto;border-radius:10px}
+.home-art figcaption{font-size:.68rem;color:var(--muted);text-align:right;margin-top:5px;line-height:1.35}
+@media(max-width:850px){.home-hero{grid-template-columns:minmax(0,1fr);gap:10px}.home-art{display:none}}
