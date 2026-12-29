@@ -8,14 +8,17 @@
     },
     "experience": [
       {
-        "company": "Groupe BBM",
+        "company": {
+          "en": "Forvis Mazars (formerly Groupe BBM)",
+          "fr": "Forvis Mazars (ex-Groupe BBM)"
+        },
         "role": {
           "en": "Experienced financial auditor",
           "fr": "Auditeur confirmé"
         },
         "period": {
-          "en": "Grenoble | November 2024 – Present | Experienced auditor since January 2026",
-          "fr": "Grenoble | Novembre 2024 – Aujourd’hui | Auditeur confirmé depuis janvier 2026"
+          "en": "Grenoble | November 2024 – Present | Experienced auditor since January 2026 | Groupe BBM joined Forvis Mazars in September 2026",
+          "fr": "Grenoble | Novembre 2024 – Aujourd’hui | Auditeur confirmé depuis janvier 2026 | Intégration du Groupe BBM à Forvis Mazars en septembre 2026"
         },
         "bullets": {
           "en": [
