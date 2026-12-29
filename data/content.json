@@ -1,0 +1,110 @@
+{
+  "portfolios": [],
+  "research": [],
+  "cv": {
+    "profile": {
+      "en": "Experience in financial audit, acquisition due diligence and corporate finance, complemented by a background in asset management and fund valuation. Education in corporate finance and financial markets.",
+      "fr": "Expérience en audit financier, audits d’acquisition et missions de corporate finance, complétée par un parcours en gestion d’actifs et valorisation de fonds. Formation en finance d’entreprise et finance de marché."
+    },
+    "experience": [
+      {
+        "company": "Groupe BBM",
+        "role": {
+          "en": "Experienced financial auditor",
+          "fr": "Auditeur confirmé"
+        },
+        "period": {
+          "en": "Grenoble | November 2024 – Present | Experienced auditor since January 2026",
+          "fr": "Grenoble | Novembre 2024 – Aujourd’hui | Auditeur confirmé depuis janvier 2026"
+        },
+        "bullets": {
+          "en": [
+            "Statutory audit of SMEs and mid-sized companies, including industrial and financial sectors; special audit engagements.",
+            "Engagement leadership on statutory audits, including two investment banking subsidiaries.",
+            "Acquisition due diligence, risk identification, synthesis and participation in client presentations.",
+            "Equity valuation using multiples and adjusted net asset value; business plans, financial forecasts and warrant valuation using the Option Pricing Model."
+          ],
+          "fr": [
+            "Audit légal auprès de PME et ETI, notamment industrielles et financières ; missions exceptionnelles de commissariat.",
+            "Chef de mission sur plusieurs audits légaux, dont deux filiales bancaires d’investissement.",
+            "Audits d’acquisition, identification des risques, préparation des synthèses et participation aux restitutions.",
+            "Valorisation de titres par multiples et actif net réévalué ; business plans, prévisionnels et valorisation de BSA par OPM."
+          ]
+        }
+      },
+      {
+        "company": "BNP Paribas Asset Management",
+        "role": {
+          "en": "Product Strategy Manager",
+          "fr": "Product Strategy Manager"
+        },
+        "period": {
+          "en": "Paris | August 2021 – August 2023",
+          "fr": "Paris | Août 2021 – Août 2023"
+        },
+        "bullets": {
+          "en": [
+            "Prepared submissions for the global product committee concerning fund range development.",
+            "Analysed strategic product projects: launches, mergers, liquidations, strategy changes and ESG; collaborated with international teams in English.",
+            "Monthly executive committee reporting on European asset manager fund flows and competitive analysis."
+          ],
+          "fr": [
+            "Préparation des dossiers au comité mondial des produits pour le développement de la gamme de fonds.",
+            "Analyse des projets stratégiques : créations, fusions, liquidations, stratégies et ESG ; collaboration internationale en anglais.",
+            "Reporting mensuel au COMEX sur les flux de collecte européens et analyses concurrentielles."
+          ]
+        }
+      },
+      {
+        "company": "Société Générale Securities Services",
+        "role": {
+          "en": "Fund valuation analyst",
+          "fr": "Valorisateur OPC"
+        },
+        "period": {
+          "en": "Paris | June 2020 – July 2021",
+          "fr": "Paris | Juin 2020 – Juillet 2021"
+        },
+        "bullets": {
+          "en": [
+            "Calculated and controlled NAVs for money market, fixed income, equity and multi-asset funds, including derivatives exposure.",
+            "Developed a semi-automated VBA process to control and transmit performance fees for asset manager approval."
+          ],
+          "fr": [
+            "Calcul et contrôle des valeurs liquidatives de fonds monétaires, obligataires, actions et multi-actifs, y compris dérivés.",
+            "Développement VBA d’un processus semi-automatisé de contrôle et transmission des commissions de surperformance."
+          ]
+        }
+      }
+    ],
+    "education": {
+      "en": [
+        "MBA Trading – Financial Markets, ESLSCA Business School (2021–2022, work-study)",
+        "Master’s in Corporate Finance and Risk Management, Grenoble IAE – INP (2018–2020)",
+        "Bachelor’s in Economics and Finance, Grenoble IAE – INP (2017–2018; Erasmus in Cork, Ireland)",
+        "Certificate in ESG Investing, CFA Institute (2022)"
+      ],
+      "fr": [
+        "MBA Trading – Finance de marché, ESLSCA Business School (2021–2022, alternance)",
+        "Master Finance d’entreprise et gestion des risques, Grenoble IAE – INP (2018–2020)",
+        "Licence Économie et Finance, Grenoble IAE – INP (2017–2018 ; Erasmus à Cork, Irlande)",
+        "Certificate in ESG Investing, CFA Institute (2022)"
+      ]
+    },
+    "skills": {
+      "en": [
+        "Financial analysis, audit, valuation, business plans and financial modelling.",
+        "Excel, VBA, Word (professional); generative AI (advanced); Power BI, Python and Bloomberg (basic knowledge).",
+        "French (native), English (professional), German (school level).",
+        "Winner of Vanguard ETF Challenge 2020; second place in Challenge Liliane 2020."
+      ],
+      "fr": [
+        "Analyse financière, audit, valorisation, business plans et modélisation financière.",
+        "Excel, VBA, Word (usage professionnel) ; IA générative (usage avancé) ; Power BI, Python et Bloomberg (notions).",
+        "Français (natif), anglais (professionnel), allemand (niveau scolaire).",
+        "Vainqueur du Vanguard ETF Challenge 2020 ; 2e place au Challenge Liliane 2020."
+      ]
+    },
+    "pdf": {}
+  }
+}
