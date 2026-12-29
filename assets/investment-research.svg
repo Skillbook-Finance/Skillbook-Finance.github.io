@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-labelledby="title">
+<title id="title">Abstract investment research illustration; not actual data</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FCFBF8"/><stop offset="1" stop-color="#DCE9DF"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".94"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".52"/></linearGradient>
+</defs>
+<rect width="640" height="260" rx="14" fill="url(#bg)"/>
+<ellipse cx="432" cy="113" rx="166" ry="106" fill="#BDD2C2" opacity=".26" transform="rotate(-20 432 113)"/>
+<g transform="translate(129 35) rotate(-8 104 92)">
+<rect x="5" y="7" width="215" height="185" rx="8" fill="#527D6B" opacity=".06"/>
+<rect width="215" height="185" rx="8" fill="url(#paper)" stroke="#FFFFFF"/>
+<rect x="20" y="20" width="70" height="5" rx="2" fill="#527D6B" opacity=".65"/>
+<rect x="20" y="34" width="162" height="8" rx="2" fill="#B8CBBD"/>
+<path d="M20 55H190" stroke="#9EB4A5" stroke-width="2" opacity=".38"/><path d="M20 64H190" stroke="#9EB4A5" stroke-width="2" opacity=".38"/><path d="M20 73H190" stroke="#9EB4A5" stroke-width="2" opacity=".38"/>
+<rect x="23" y="150" width="13" height="14" rx="2" fill="#7D9F8B" opacity="0.35"/><rect x="45" y="130" width="13" height="34" rx="2" fill="#7D9F8B" opacity="0.41"/><rect x="67" y="139" width="13" height="25" rx="2" fill="#7D9F8B" opacity="0.47"/><rect x="89" y="116" width="13" height="48" rx="2" fill="#7D9F8B" opacity="0.53"/><rect x="111" y="126" width="13" height="38" rx="2" fill="#7D9F8B" opacity="0.59"/><rect x="133" y="100" width="13" height="64" rx="2" fill="#7D9F8B" opacity="0.65"/><rect x="155" y="111" width="13" height="53" rx="2" fill="#7D9F8B" opacity="0.71"/><rect x="177" y="89" width="13" height="75" rx="2" fill="#7D9F8B" opacity="0.77"/>
+<path d="M20 166H195" stroke="#C5D5C9"/>
+</g>
+<g transform="translate(285 25) rotate(7 109 96)">
+<rect x="5" y="8" width="230" height="200" rx="9" fill="#304A40" opacity=".055"/>
+<rect width="230" height="200" rx="9" fill="url(#paper)" stroke="#FFFFFF"/>
+<rect x="20" y="20" width="88" height="5" rx="2" fill="#527D6B" opacity=".7"/>
+<rect x="20" y="34" width="169" height="8" rx="2" fill="#AFC6B6"/>
+<path d="M20 65H209" stroke="#A8BEB0" opacity=".3"/><path d="M20 90H209" stroke="#A8BEB0" opacity=".3"/><path d="M20 115H209" stroke="#A8BEB0" opacity=".3"/><path d="M20 140H209" stroke="#A8BEB0" opacity=".3"/>
+<path d="M20 135L41 121L58 128L78 100L98 111L119 87L137 94L158 70L178 81L192 58L209 50" fill="none" stroke="#527D6B" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M20 135L41 132L58 118L78 123L98 108L119 114L137 99L158 104L178 89L192 93L209 75" fill="none" stroke="#A1B5A7" stroke-width="1.4" stroke-dasharray="4 4"/>
+<path d="M20 156H130" stroke="#9EB4A5" stroke-width="2" opacity=".38"/><path d="M166 156H209" stroke="#527D6B" stroke-width="2" opacity=".4"/><path d="M20 167H130" stroke="#9EB4A5" stroke-width="2" opacity=".38"/><path d="M166 167H209" stroke="#527D6B" stroke-width="2" opacity=".4"/><path d="M20 178H130" stroke="#9EB4A5" stroke-width="2" opacity=".38"/><path d="M166 178H209" stroke="#527D6B" stroke-width="2" opacity=".4"/>
+</g>
+<g transform="translate(483 143)">
+<rect width="102" height="86" rx="10" fill="#F8FAF7" fill-opacity=".86" stroke="#FFFFFF"/>
+<circle cx="51" cy="43" r="24" fill="none" stroke="#DFE9DF" stroke-width="11"/>
+<circle cx="51" cy="43" r="24" fill="none" stroke="#729B85" stroke-width="11" stroke-dasharray="96 151" transform="rotate(-90 51 43)"/>
+<circle cx="51" cy="43" r="24" fill="none" stroke="#B2C9B9" stroke-width="11" stroke-dasharray="38 151" stroke-dashoffset="-99" transform="rotate(-90 51 43)"/>
+</g></svg>
