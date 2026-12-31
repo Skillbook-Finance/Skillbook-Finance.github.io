@@ -120,11 +120,8 @@
         },
         "indicators": [
           {
-            "label": {
-              "en": "Fundraising",
-              "fr": "Collecte des fonds"
-            },
-            "value": 16.8,
+            "metric": "pe",
+            "value": 10.6,
             "unit": {
               "en": "€bn",
               "fr": "Md€"
@@ -138,40 +135,37 @@
               "url": "https://www.franceinvest.eu/activite-du-capital-investissement-francais-au-s1-2025-2/"
             },
             "scope": {
-              "en": "French managers, including infrastructure",
-              "fr": "Gérants français, infrastructure incluse"
+              "en": "French managers, excl. infrastructure; incl. VC",
+              "fr": "Gérants français, hors infrastructure ; VC inclus"
             },
             "decimals": 1,
-            "change": -7,
+            "change": 2,
             "changeBasis": {
               "en": "YoY",
               "fr": "sur un an"
             }
           },
           {
-            "label": {
-              "en": "Exit proceeds (at historical cost)",
-              "fr": "Cessions (au coût historique)"
-            },
-            "value": 6.1,
+            "metric": "vc",
+            "value": 4.2,
             "unit": {
               "en": "€bn",
               "fr": "Md€"
             },
             "period": {
-              "en": "H1 2026",
-              "fr": "S1 2026"
+              "en": "Q3 2026",
+              "fr": "T3 2026"
             },
             "source": {
-              "name": "France Invest / Grant Thornton",
-              "url": "https://www.franceinvest.eu/activite-du-capital-investissement-francais-au-s1-2025-2/"
+              "name": "EY",
+              "url": "https://www.ey.com/fr_fr/insights/fast-growing-companies/barometre-ey-du-capital-risque-les-resultats"
             },
             "scope": {
-              "en": "French managers’ reported divestments",
-              "fr": "Désinvestissements des gérants français"
+              "en": "French startups",
+              "fr": "Startups françaises"
             },
             "decimals": 1,
-            "change": 24,
+            "change": 50,
             "changeBasis": {
               "en": "YoY",
               "fr": "sur un an"
@@ -212,31 +206,8 @@
             "changeBasis": {
               "en": "YoY",
               "fr": "sur un an"
-            }
-          },
-          {
-            "label": {
-              "en": "VC financing rounds",
-              "fr": "Tours de financement VC"
             },
-            "value": 123,
-            "unit": {
-              "en": "",
-              "fr": ""
-            },
-            "period": {
-              "en": "H1 2026",
-              "fr": "S1 2026"
-            },
-            "source": {
-              "name": "SECA / Startupticker",
-              "url": "https://www.seca.ch/our-activities/seca-chapters/venture-capital/"
-            },
-            "scope": {
-              "en": "Swiss startups",
-              "fr": "Startups suisses"
-            },
-            "decimals": 0
+            "metric": "vc"
           }
         ]
       },
@@ -247,35 +218,8 @@
         },
         "indicators": [
           {
-            "label": {
-              "en": "Mid-market acquisition multiple",
-              "fr": "Multiple d’acquisition mid-market"
-            },
-            "value": 8.9,
-            "unit": {
-              "en": "×",
-              "fr": "×"
-            },
-            "period": {
-              "en": "Q3 2026",
-              "fr": "T3 2026"
-            },
-            "source": {
-              "name": "Argos / Epsilon Research",
-              "url": "https://argos.fund/argos-index-3rd-quarter-2026/"
-            },
-            "scope": {
-              "en": "Eurozone median EV/EBITDA, rolling 6 months",
-              "fr": "Médiane VE/EBITDA zone euro, 6 mois glissants"
-            },
-            "decimals": 1
-          },
-          {
-            "label": {
-              "en": "Leveraged debt issuance",
-              "fr": "Émissions de dette à effet de levier"
-            },
-            "value": 111.3,
+            "metric": "pe",
+            "value": 149.15,
             "unit": {
               "en": "€bn",
               "fr": "Md€"
@@ -285,19 +229,40 @@
               "fr": "T3 2026"
             },
             "source": {
-              "name": "AFME",
-              "url": "https://www.afme.eu/publications/data-research/european-high-yield-leveraged-loan-and-private-credit-report-q3-2026/"
+              "name": "PitchBook",
+              "url": "https://pitchbook.com/news/articles/us-investors-prop-up-european-pe-as-dealmaking-drops-off-in-q3"
             },
             "scope": {
-              "en": "Europe; loans, direct lending and high yield",
-              "fr": "Europe ; prêts, dette privée et high yield"
+              "en": "European deals incl. estimates",
+              "fr": "Transactions européennes, estimations incluses"
             },
-            "decimals": 1,
-            "change": -42.5,
+            "decimals": 2,
+            "change": -10.9,
             "changeBasis": {
               "en": "QoQ",
               "fr": "sur le trimestre"
             }
+          },
+          {
+            "metric": "vc",
+            "value": 28.4,
+            "unit": {
+              "en": "US$bn",
+              "fr": "Md USD"
+            },
+            "period": {
+              "en": "Q3 2026",
+              "fr": "T3 2026"
+            },
+            "source": {
+              "name": "KPMG Venture Pulse",
+              "url": "https://kpmg.com/xx/en/media/press-releases/2026/10/ai-megadeals-dominate-venture-capital-as-investors-pour-billions-into-fewer-startups.html"
+            },
+            "scope": {
+              "en": "Europe, including France and Switzerland",
+              "fr": "Europe, France et Suisse incluses"
+            },
+            "decimals": 1
           }
         ]
       },
@@ -322,14 +287,15 @@
               "fr": "9M 2026"
             },
             "source": {
-              "name": "KPMG",
-              "url": "https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.html"
+              "name": "KPMG Pulse of PE",
+              "url": "https://kpmg.com/xx/en/what-we-do/industries/private-equity/pulse-of-private-equity/united-states.html"
             },
             "scope": {
-              "en": "US activity as defined by KPMG",
-              "fr": "Activité américaine selon KPMG"
+              "en": "United States",
+              "fr": "États-Unis"
             },
-            "decimals": 1
+            "decimals": 1,
+            "metric": "pe"
           },
           {
             "label": {
@@ -347,47 +313,65 @@
             },
             "source": {
               "name": "CVCA",
-              "url": "https://www.cvca.ca/insights/market-reports/ytd-q3-2026/"
+              "url": "https://intelligence.cvca.ca/reports/q3-2026-vc-pe-canadian-market-overview"
             },
             "scope": {
-              "en": "Canadian activity as defined by CVCA",
-              "fr": "Activité canadienne selon CVCA"
+              "en": "Canada",
+              "fr": "Canada"
+            },
+            "decimals": 1,
+            "metric": "pe"
+          },
+          {
+            "metric": "vc",
+            "value": 98.4,
+            "unit": {
+              "en": "US$bn",
+              "fr": "Md USD"
+            },
+            "period": {
+              "en": "Q3 2026",
+              "fr": "T3 2026"
+            },
+            "source": {
+              "name": "KPMG Venture Pulse",
+              "url": "https://kpmg.com/xx/en/media/press-releases/2026/10/ai-megadeals-dominate-venture-capital-as-investors-pour-billions-into-fewer-startups.html"
+            },
+            "scope": {
+              "en": "United States",
+              "fr": "États-Unis"
             },
             "decimals": 1
+          },
+          {
+            "metric": "vc",
+            "value": 0.8663,
+            "unit": {
+              "en": "US$bn",
+              "fr": "Md USD"
+            },
+            "period": {
+              "en": "Q3 2026",
+              "fr": "T3 2026"
+            },
+            "source": {
+              "name": "KPMG Venture Pulse",
+              "url": "https://kpmg.com/xx/en/media/press-releases/2026/10/ai-megadeals-dominate-venture-capital-as-investors-pour-billions-into-fewer-startups.html"
+            },
+            "scope": {
+              "en": "Canada",
+              "fr": "Canada"
+            },
+            "decimals": 2
           }
         ]
       },
       {
         "name": {
-          "en": "Global & Asia-Pacific",
-          "fr": "Monde et Asie-Pacifique"
+          "en": "Asia-Pacific",
+          "fr": "Asie-Pacifique"
         },
         "indicators": [
-          {
-            "label": {
-              "en": "Global private equity return",
-              "fr": "Performance PE mondiale"
-            },
-            "value": 5.6,
-            "unit": {
-              "en": "%",
-              "fr": "%"
-            },
-            "period": {
-              "en": "Q2 2026",
-              "fr": "T2 2026"
-            },
-            "source": {
-              "name": "MSCI",
-              "url": "https://www.msci.com/research-and-insights/paper/msci-private-capital-benchmarks-summary"
-            },
-            "scope": {
-              "en": "Quarterly fund benchmark return",
-              "fr": "Rendement trimestriel du benchmark de fonds"
-            },
-            "decimals": 1,
-            "signed": true
-          },
           {
             "label": {
               "en": "Asia-Pacific PE investment",
@@ -407,8 +391,80 @@
               "url": "https://kpmg.com/xx/en/what-we-do/industries/private-equity/pulse-of-private-equity/aspac.html"
             },
             "scope": {
-              "en": "Regional activity as defined by KPMG",
-              "fr": "Activité régionale selon KPMG"
+              "en": "Asia-Pacific",
+              "fr": "Asie-Pacifique"
+            },
+            "decimals": 1,
+            "metric": "pe"
+          },
+          {
+            "metric": "vc",
+            "value": 39.8,
+            "unit": {
+              "en": "US$bn",
+              "fr": "Md USD"
+            },
+            "period": {
+              "en": "Q3 2026",
+              "fr": "T3 2026"
+            },
+            "source": {
+              "name": "KPMG Venture Pulse",
+              "url": "https://kpmg.com/xx/en/media/press-releases/2026/10/ai-megadeals-dominate-venture-capital-as-investors-pour-billions-into-fewer-startups.html"
+            },
+            "scope": {
+              "en": "Asia (KPMG regional series)",
+              "fr": "Asie (série régionale KPMG)"
+            },
+            "decimals": 1
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Global",
+          "fr": "Monde"
+        },
+        "indicators": [
+          {
+            "metric": "pe",
+            "value": 1500,
+            "unit": {
+              "en": "US$bn",
+              "fr": "Md USD"
+            },
+            "period": {
+              "en": "9M 2026",
+              "fr": "9M 2026"
+            },
+            "source": {
+              "name": "KPMG Pulse of PE",
+              "url": "https://kpmg.com/xx/en/what-we-do/industries/private-equity/pulse-of-private-equity.html"
+            },
+            "scope": {
+              "en": "Global; rounded published total",
+              "fr": "Monde ; total publié arrondi"
+            },
+            "decimals": 0
+          },
+          {
+            "metric": "vc",
+            "value": 170.9,
+            "unit": {
+              "en": "US$bn",
+              "fr": "Md USD"
+            },
+            "period": {
+              "en": "Q3 2026",
+              "fr": "T3 2026"
+            },
+            "source": {
+              "name": "KPMG Venture Pulse",
+              "url": "https://kpmg.com/xx/en/media/press-releases/2026/10/ai-megadeals-dominate-venture-capital-as-investors-pour-billions-into-fewer-startups.html"
+            },
+            "scope": {
+              "en": "Global",
+              "fr": "Monde"
             },
             "decimals": 1
           }
@@ -416,6 +472,115 @@
       }
     ],
     "reports": [],
-    "analyses": []
+    "analyses": [],
+    "benchmarks": [
+      {
+        "label": {
+          "en": "Global PE fund return",
+          "fr": "Performance mondiale des fonds PE"
+        },
+        "value": 5.6,
+        "unit": {
+          "en": "%",
+          "fr": "%"
+        },
+        "period": {
+          "en": "Q2 2026",
+          "fr": "T2 2026"
+        },
+        "source": {
+          "name": "MSCI",
+          "url": "https://www.msci.com/research-and-insights/paper/msci-private-capital-benchmarks-summary"
+        },
+        "scope": {
+          "en": "Quarterly fund benchmark return",
+          "fr": "Rendement trimestriel du benchmark de fonds"
+        },
+        "decimals": 1,
+        "signed": true
+      },
+      {
+        "label": {
+          "en": "Eurozone acquisition multiple",
+          "fr": "Multiple d’acquisition zone euro"
+        },
+        "value": 8.9,
+        "unit": {
+          "en": "×",
+          "fr": "×"
+        },
+        "period": {
+          "en": "Q3 2026",
+          "fr": "T3 2026"
+        },
+        "source": {
+          "name": "Argos / Epsilon Research",
+          "url": "https://argos.fund/argos-index-3rd-quarter-2026/"
+        },
+        "scope": {
+          "en": "Eurozone median EV/EBITDA, rolling 6 months",
+          "fr": "Médiane VE/EBITDA zone euro, 6 mois glissants"
+        },
+        "decimals": 1
+      },
+      {
+        "label": {
+          "en": "European leveraged debt issuance",
+          "fr": "Émissions de dette à effet de levier en Europe"
+        },
+        "value": 111.3,
+        "unit": {
+          "en": "€bn",
+          "fr": "Md€"
+        },
+        "period": {
+          "en": "Q3 2026",
+          "fr": "T3 2026"
+        },
+        "source": {
+          "name": "AFME",
+          "url": "https://www.afme.eu/publications/data-research/european-high-yield-leveraged-loan-and-private-credit-report-q3-2026/"
+        },
+        "scope": {
+          "en": "Europe; loans, direct lending and high yield",
+          "fr": "Europe ; prêts, dette privée et high yield"
+        },
+        "decimals": 1,
+        "change": -42.5,
+        "changeBasis": {
+          "en": "QoQ",
+          "fr": "sur le trimestre"
+        }
+      },
+      {
+        "label": {
+          "en": "French managers’ fundraising",
+          "fr": "Collecte des gérants français"
+        },
+        "value": 16.8,
+        "unit": {
+          "en": "€bn",
+          "fr": "Md€"
+        },
+        "period": {
+          "en": "H1 2026",
+          "fr": "S1 2026"
+        },
+        "source": {
+          "name": "France Invest / Grant Thornton",
+          "url": "https://www.franceinvest.eu/activite-du-capital-investissement-francais-au-s1-2025-2/"
+        },
+        "scope": {
+          "en": "French managers, including infrastructure",
+          "fr": "Gérants français, infrastructure incluse"
+        },
+        "decimals": 1,
+        "change": -7,
+        "changeBasis": {
+          "en": "YoY",
+          "fr": "sur un an"
+        }
+      }
+    ]
   }
 }
