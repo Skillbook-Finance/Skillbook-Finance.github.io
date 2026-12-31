@@ -109,3 +109,17 @@ th{font-weight:500;color:var(--muted);font-size:.76rem}tbody tr:last-child td{bo
 .portfolio-summary-foot{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1px solid var(--line);padding-top:8px;font-size:.7rem;color:var(--muted)}
 .portfolio-summary-foot a{white-space:nowrap;color:var(--sage)}
 @media(max-width:850px){.portfolio-overview{grid-template-columns:1fr}.portfolio-summary{padding:14px}.portfolio-main-stat strong{font-size:1.8rem}}
+
+/* Private markets: reuse the existing sage/forest palette and compact scorecards. */
+.approach{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.pm-dashboard{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pm-region{min-width:0;background:linear-gradient(145deg,rgba(234,240,234,.64),rgba(255,255,255,.82));border:1px solid var(--line);border-radius:8px;padding:14px 15px}
+.pm-region h3{margin:0 0 10px;font-size:.95rem}
+.pm-indicator{display:flex;flex-direction:column;gap:3px;padding:10px 0;border-top:1px solid var(--line)}
+.pm-label{font-size:.8rem;color:var(--ink);font-weight:500}
+.pm-indicator strong{font-size:clamp(1.25rem,2.1vw,1.8rem);line-height:1.2;font-weight:500;color:var(--forest);font-variant-numeric:tabular-nums}
+.pm-period,.pm-source,.pm-scope{font-size:.72rem;color:var(--muted)}
+.pm-source a{color:var(--sage);overflow-wrap:anywhere}
+@media(max-width:850px){.pm-dashboard,.approach{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pm-dashboard,.approach{grid-template-columns:1fr}}
+@media(min-width:701px) and (max-width:950px){.header-inner{gap:14px}.header nav{gap:14px}}

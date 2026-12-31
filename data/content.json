@@ -109,5 +109,313 @@
       ]
     },
     "pdf": {}
+  },
+  "privateMarkets": {
+    "asOf": "2026-12-31",
+    "regions": [
+      {
+        "name": {
+          "en": "France",
+          "fr": "France"
+        },
+        "indicators": [
+          {
+            "label": {
+              "en": "Fundraising",
+              "fr": "Collecte des fonds"
+            },
+            "value": 16.8,
+            "unit": {
+              "en": "€bn",
+              "fr": "Md€"
+            },
+            "period": {
+              "en": "H1 2026",
+              "fr": "S1 2026"
+            },
+            "source": {
+              "name": "France Invest / Grant Thornton",
+              "url": "https://www.franceinvest.eu/activite-du-capital-investissement-francais-au-s1-2025-2/"
+            },
+            "scope": {
+              "en": "French managers, including infrastructure",
+              "fr": "Gérants français, infrastructure incluse"
+            },
+            "decimals": 1,
+            "change": -7,
+            "changeBasis": {
+              "en": "YoY",
+              "fr": "sur un an"
+            }
+          },
+          {
+            "label": {
+              "en": "Exit proceeds (at historical cost)",
+              "fr": "Cessions (au coût historique)"
+            },
+            "value": 6.1,
+            "unit": {
+              "en": "€bn",
+              "fr": "Md€"
+            },
+            "period": {
+              "en": "H1 2026",
+              "fr": "S1 2026"
+            },
+            "source": {
+              "name": "France Invest / Grant Thornton",
+              "url": "https://www.franceinvest.eu/activite-du-capital-investissement-francais-au-s1-2025-2/"
+            },
+            "scope": {
+              "en": "French managers’ reported divestments",
+              "fr": "Désinvestissements des gérants français"
+            },
+            "decimals": 1,
+            "change": 24,
+            "changeBasis": {
+              "en": "YoY",
+              "fr": "sur un an"
+            }
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Switzerland",
+          "fr": "Suisse"
+        },
+        "indicators": [
+          {
+            "label": {
+              "en": "VC investment in startups",
+              "fr": "Financement VC des startups"
+            },
+            "value": 1.25,
+            "unit": {
+              "en": "CHF bn",
+              "fr": "Md CHF"
+            },
+            "period": {
+              "en": "H1 2026",
+              "fr": "S1 2026"
+            },
+            "source": {
+              "name": "SECA / Startupticker",
+              "url": "https://www.seca.ch/our-activities/seca-chapters/venture-capital/"
+            },
+            "scope": {
+              "en": "Swiss startups; not fund fundraising",
+              "fr": "Startups suisses ; hors collecte des fonds"
+            },
+            "decimals": 2,
+            "change": -15.5,
+            "changeBasis": {
+              "en": "YoY",
+              "fr": "sur un an"
+            }
+          },
+          {
+            "label": {
+              "en": "VC financing rounds",
+              "fr": "Tours de financement VC"
+            },
+            "value": 123,
+            "unit": {
+              "en": "",
+              "fr": ""
+            },
+            "period": {
+              "en": "H1 2026",
+              "fr": "S1 2026"
+            },
+            "source": {
+              "name": "SECA / Startupticker",
+              "url": "https://www.seca.ch/our-activities/seca-chapters/venture-capital/"
+            },
+            "scope": {
+              "en": "Swiss startups",
+              "fr": "Startups suisses"
+            },
+            "decimals": 0
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Europe",
+          "fr": "Europe"
+        },
+        "indicators": [
+          {
+            "label": {
+              "en": "Mid-market acquisition multiple",
+              "fr": "Multiple d’acquisition mid-market"
+            },
+            "value": 8.9,
+            "unit": {
+              "en": "×",
+              "fr": "×"
+            },
+            "period": {
+              "en": "Q3 2026",
+              "fr": "T3 2026"
+            },
+            "source": {
+              "name": "Argos / Epsilon Research",
+              "url": "https://argos.fund/argos-index-3rd-quarter-2026/"
+            },
+            "scope": {
+              "en": "Eurozone median EV/EBITDA, rolling 6 months",
+              "fr": "Médiane VE/EBITDA zone euro, 6 mois glissants"
+            },
+            "decimals": 1
+          },
+          {
+            "label": {
+              "en": "Leveraged debt issuance",
+              "fr": "Émissions de dette à effet de levier"
+            },
+            "value": 111.3,
+            "unit": {
+              "en": "€bn",
+              "fr": "Md€"
+            },
+            "period": {
+              "en": "Q3 2026",
+              "fr": "T3 2026"
+            },
+            "source": {
+              "name": "AFME",
+              "url": "https://www.afme.eu/publications/data-research/european-high-yield-leveraged-loan-and-private-credit-report-q3-2026/"
+            },
+            "scope": {
+              "en": "Europe; loans, direct lending and high yield",
+              "fr": "Europe ; prêts, dette privée et high yield"
+            },
+            "decimals": 1,
+            "change": -42.5,
+            "changeBasis": {
+              "en": "QoQ",
+              "fr": "sur le trimestre"
+            }
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "North America",
+          "fr": "Amérique du Nord"
+        },
+        "indicators": [
+          {
+            "label": {
+              "en": "US private equity investment",
+              "fr": "Investissements PE aux États-Unis"
+            },
+            "value": 793.4,
+            "unit": {
+              "en": "US$bn",
+              "fr": "Md USD"
+            },
+            "period": {
+              "en": "9M 2026",
+              "fr": "9M 2026"
+            },
+            "source": {
+              "name": "KPMG",
+              "url": "https://kpmg.com/us/en/articles/2026/q3-26-private-equity-investment-trends.html"
+            },
+            "scope": {
+              "en": "US activity as defined by KPMG",
+              "fr": "Activité américaine selon KPMG"
+            },
+            "decimals": 1
+          },
+          {
+            "label": {
+              "en": "Canadian private equity investment",
+              "fr": "Investissements PE au Canada"
+            },
+            "value": 27.5,
+            "unit": {
+              "en": "C$bn",
+              "fr": "Md CAD"
+            },
+            "period": {
+              "en": "9M 2026",
+              "fr": "9M 2026"
+            },
+            "source": {
+              "name": "CVCA",
+              "url": "https://www.cvca.ca/insights/market-reports/ytd-q3-2026/"
+            },
+            "scope": {
+              "en": "Canadian activity as defined by CVCA",
+              "fr": "Activité canadienne selon CVCA"
+            },
+            "decimals": 1
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Global & Asia-Pacific",
+          "fr": "Monde et Asie-Pacifique"
+        },
+        "indicators": [
+          {
+            "label": {
+              "en": "Global private equity return",
+              "fr": "Performance PE mondiale"
+            },
+            "value": 5.6,
+            "unit": {
+              "en": "%",
+              "fr": "%"
+            },
+            "period": {
+              "en": "Q2 2026",
+              "fr": "T2 2026"
+            },
+            "source": {
+              "name": "MSCI",
+              "url": "https://www.msci.com/research-and-insights/paper/msci-private-capital-benchmarks-summary"
+            },
+            "scope": {
+              "en": "Quarterly fund benchmark return",
+              "fr": "Rendement trimestriel du benchmark de fonds"
+            },
+            "decimals": 1,
+            "signed": true
+          },
+          {
+            "label": {
+              "en": "Asia-Pacific PE investment",
+              "fr": "Investissements PE en Asie-Pacifique"
+            },
+            "value": 137.8,
+            "unit": {
+              "en": "US$bn",
+              "fr": "Md USD"
+            },
+            "period": {
+              "en": "9M 2026",
+              "fr": "9M 2026"
+            },
+            "source": {
+              "name": "KPMG",
+              "url": "https://kpmg.com/xx/en/what-we-do/industries/private-equity/pulse-of-private-equity/aspac.html"
+            },
+            "scope": {
+              "en": "Regional activity as defined by KPMG",
+              "fr": "Activité régionale selon KPMG"
+            },
+            "decimals": 1
+          }
+        ]
+      }
+    ],
+    "reports": [],
+    "analyses": []
   }
 }

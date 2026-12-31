@@ -10,3 +10,7 @@ Private draft until owner approval. Static HTML/CSS/JavaScript, no build step.
 - HTML noindex is not access control and does not cover PDF files.
 - Draft uses custom compact CSS and native SVG charts; Bootstrap and Chart.js are not currently installed.
 - Before launch: confirm strategies, contents, public CV PDFs, dedicated contact address, methodology and privacy; enable Pages on main / root, HTTPS, and test.
+
+## Private markets
+
+The bilingual `#private-markets` route reads `privateMarkets` from `data/content.json`. Update `asOf` only after checking the data. Each region has a bilingual `name` and `indicators` array; each indicator has `label`, numeric `value`, bilingual `unit` and `period`, `source` (`name`, original HTTPS `url`), `scope`, `decimals`, and optional `signed`, `change` and bilingual `changeBasis`. Keep reference periods and scopes explicit; use null for unavailable observations. `reports` and `analyses` use the existing research publication schema and relative PDF paths. Never publish placeholder PDF links or simulated results as actual fund performance.
